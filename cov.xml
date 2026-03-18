@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1773857717">
+  <project timestamp="1773857717" name="Clover Coverage">
+    <package name="Haeckel\Marshall\Arr\Filter">
+      <file name="/home/haeckel/code/personal/marshal/src/Arr/Filter/FilterEmpty.php">
+        <class name="Haeckel\Marshall\Arr\Filter\FilterEmpty" namespace="Haeckel\Marshall\Arr\Filter">
+          <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+        </class>
+        <line num="9" type="method" name="__invoke" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="11" type="stmt" count="0"/>
+        <metrics loc="14" ncloc="14" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/Arr/Filter/FilterNull.php">
+        <class name="Haeckel\Marshall\Arr\Filter\FilterNull" namespace="Haeckel\Marshall\Arr\Filter">
+          <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+        </class>
+        <line num="9" type="method" name="__invoke" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="11" type="stmt" count="0"/>
+        <metrics loc="14" ncloc="14" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+      </file>
+    </package>
+    <file name="/home/haeckel/code/personal/marshal/src/Arr/Filter/KV.php">
+      <metrics loc="11" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <file name="/home/haeckel/code/personal/marshal/src/Arr/Filter/Key.php">
+      <metrics loc="11" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <file name="/home/haeckel/code/personal/marshal/src/Arr/Filter/Value.php">
+      <metrics loc="11" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <file name="/home/haeckel/code/personal/marshal/src/Arr/Marshallable.php">
+      <metrics loc="14" ncloc="13" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <package name="Haeckel\Marshall\Arr">
+      <file name="/home/haeckel/code/personal/marshal/src/Arr/MarshallableTrait.php">
+        <class name="Haeckel\Marshall\Arr\MarshallableTrait" namespace="Haeckel\Marshall\Arr">
+          <metrics complexity="8" methods="1" coveredmethods="0" conditionals="16" coveredconditionals="0" statements="14" coveredstatements="0" elements="31" coveredelements="0"/>
+        </class>
+        <line num="14" type="method" name="marshallToArray" visibility="public" complexity="8" crap="72" count="0"/>
+        <line num="17" type="stmt" count="0"/>
+        <line num="18" type="stmt" count="0"/>
+        <line num="19" type="stmt" count="0"/>
+        <line num="20" type="stmt" count="0"/>
+        <line num="21" type="stmt" count="0"/>
+        <line num="22" type="stmt" count="0"/>
+        <line num="23" type="stmt" count="0"/>
+        <line num="24" type="stmt" count="0"/>
+        <line num="27" type="stmt" count="0"/>
+        <line num="28" type="stmt" count="0"/>
+        <line num="29" type="stmt" count="0"/>
+        <line num="31" type="stmt" count="0"/>
+        <line num="32" type="stmt" count="0"/>
+        <line num="36" type="stmt" count="0"/>
+        <metrics loc="39" ncloc="34" classes="1" methods="1" coveredmethods="0" conditionals="16" coveredconditionals="0" statements="14" coveredstatements="0" elements="31" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/Arr/UnmarshalResult.php">
+        <class name="Haeckel\Marshall\Arr\UnmarshalResult" namespace="Haeckel\Marshall\Arr">
+          <metrics complexity="1" methods="1" coveredmethods="1" conditionals="1" coveredconditionals="1" statements="1" coveredstatements="1" elements="3" coveredelements="3"/>
+        </class>
+        <line num="9" type="method" name="__construct" visibility="public" complexity="1" crap="1" count="2"/>
+        <line num="14" type="stmt" count="2"/>
+        <metrics loc="16" ncloc="16" classes="1" methods="1" coveredmethods="1" conditionals="1" coveredconditionals="1" statements="1" coveredstatements="1" elements="3" coveredelements="3"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/Arr/UnmarshallableTrait.php">
+        <class name="Haeckel\Marshall\Arr\UnmarshallableTrait" namespace="Haeckel\Marshall\Arr">
+          <metrics complexity="53" methods="6" coveredmethods="0" conditionals="99" coveredconditionals="57" statements="124" coveredstatements="60" elements="229" coveredelements="117"/>
+        </class>
+        <line num="12" type="method" name="unmarshallFromArray" visibility="public" complexity="7" crap="47.62" count="2"/>
+        <line num="14" type="stmt" count="2"/>
+        <line num="15" type="stmt" count="2"/>
+        <line num="16" type="stmt" count="2"/>
+        <line num="17" type="stmt" count="0"/>
+        <line num="18" type="stmt" count="0"/>
+        <line num="19" type="stmt" count="0"/>
+        <line num="21" type="stmt" count="2"/>
+        <line num="22" type="stmt" count="2"/>
+        <line num="25" type="stmt" count="2"/>
+        <line num="26" type="stmt" count="1"/>
+        <line num="27" type="stmt" count="1"/>
+        <line num="28" type="stmt" count="1"/>
+        <line num="32" type="stmt" count="2"/>
+        <line num="33" type="stmt" count="2"/>
+        <line num="36" type="stmt" count="0"/>
+        <line num="39" type="method" name="getUnmarshalFactoryMethod" visibility="private" complexity="4" crap="12.19" count="2"/>
+        <line num="41" type="stmt" count="2"/>
+        <line num="42" type="stmt" count="2"/>
+        <line num="43" type="stmt" count="2"/>
+        <line num="44" type="stmt" count="0"/>
+        <line num="45" type="stmt" count="0"/>
+        <line num="46" type="stmt" count="0"/>
+        <line num="47" type="stmt" count="0"/>
+        <line num="49" type="stmt" count="0"/>
+        <line num="53" type="stmt" count="2"/>
+        <line num="61" type="method" name="createArgs" visibility="private" complexity="4" crap="8.74" count="2"/>
+        <line num="63" type="stmt" count="2"/>
+        <line num="65" type="stmt" count="2"/>
+        <line num="66" type="stmt" count="2"/>
+        <line num="67" type="stmt" count="2"/>
+        <line num="68" type="stmt" count="2"/>
+        <line num="69" type="stmt" count="2"/>
+        <line num="72" type="stmt" count="2"/>
+        <line num="76" type="method" name="unmarshalParam" visibility="private" complexity="11" crap="104.20" count="2"/>
+        <line num="78" type="stmt" count="2"/>
+        <line num="79" type="stmt" count="2"/>
+        <line num="80" type="stmt" count="0"/>
+        <line num="81" type="stmt" count="0"/>
+        <line num="82" type="stmt" count="0"/>
+        <line num="85" type="stmt" count="2"/>
+        <line num="86" type="stmt" count="0"/>
+        <line num="89" type="stmt" count="2"/>
+        <line num="90" type="stmt" count="0"/>
+        <line num="91" type="stmt" count="0"/>
+        <line num="93" type="stmt" count="0"/>
+        <line num="94" type="stmt" count="0"/>
+        <line num="97" type="stmt" count="0"/>
+        <line num="98" type="stmt" count="0"/>
+        <line num="99" type="stmt" count="0"/>
+        <line num="102" type="stmt" count="2"/>
+        <line num="104" type="stmt" count="2"/>
+        <line num="105" type="stmt" count="2"/>
+        <line num="106" type="stmt" count="2"/>
+        <line num="107" type="stmt" count="0"/>
+        <line num="110" type="stmt" count="2"/>
+        <line num="114" type="stmt" count="0"/>
+        <line num="115" type="stmt" count="0"/>
+        <line num="116" type="stmt" count="0"/>
+        <line num="118" type="stmt" count="0"/>
+        <line num="119" type="stmt" count="0"/>
+        <line num="120" type="stmt" count="0"/>
+        <line num="124" type="stmt" count="0"/>
+        <line num="125" type="stmt" count="0"/>
+        <line num="126" type="stmt" count="0"/>
+        <line num="129" type="method" name="unmarshalSingleType" visibility="private" complexity="19" crap="242.15" count="2"/>
+        <line num="134" type="stmt" count="2"/>
+        <line num="135" type="stmt" count="2"/>
+        <line num="136" type="stmt" count="0"/>
+        <line num="139" type="stmt" count="2"/>
+        <line num="140" type="stmt" count="1"/>
+        <line num="141" type="stmt" count="1"/>
+        <line num="142" type="stmt" count="0"/>
+        <line num="144" type="stmt" count="1"/>
+        <line num="145" type="stmt" count="1"/>
+        <line num="146" type="stmt" count="1"/>
+        <line num="147" type="stmt" count="0"/>
+        <line num="148" type="stmt" count="0"/>
+        <line num="149" type="stmt" count="0"/>
+        <line num="150" type="stmt" count="0"/>
+        <line num="151" type="stmt" count="0"/>
+        <line num="153" type="stmt" count="1"/>
+        <line num="156" type="stmt" count="1"/>
+        <line num="159" type="stmt" count="0"/>
+        <line num="160" type="stmt" count="0"/>
+        <line num="161" type="stmt" count="0"/>
+        <line num="162" type="stmt" count="0"/>
+        <line num="163" type="stmt" count="0"/>
+        <line num="164" type="stmt" count="0"/>
+        <line num="166" type="stmt" count="0"/>
+        <line num="170" type="stmt" count="2"/>
+        <line num="172" type="stmt" count="2"/>
+        <line num="173" type="stmt" count="2"/>
+        <line num="177" type="stmt" count="0"/>
+        <line num="178" type="stmt" count="0"/>
+        <line num="179" type="stmt" count="0"/>
+        <line num="184" type="stmt" count="0"/>
+        <line num="185" type="stmt" count="0"/>
+        <line num="186" type="stmt" count="0"/>
+        <line num="190" type="stmt" count="0"/>
+        <line num="191" type="stmt" count="0"/>
+        <line num="192" type="stmt" count="0"/>
+        <line num="193" type="stmt" count="0"/>
+        <line num="194" type="stmt" count="0"/>
+        <line num="197" type="stmt" count="1"/>
+        <line num="198" type="stmt" count="1"/>
+        <line num="199" type="stmt" count="0"/>
+        <line num="200" type="stmt" count="0"/>
+        <line num="201" type="stmt" count="0"/>
+        <line num="202" type="stmt" count="0"/>
+        <line num="203" type="stmt" count="0"/>
+        <line num="206" type="stmt" count="1"/>
+        <line num="207" type="stmt" count="1"/>
+        <line num="208" type="stmt" count="1"/>
+        <line num="209" type="stmt" count="1"/>
+        <line num="210" type="stmt" count="1"/>
+        <line num="213" type="stmt" count="1"/>
+        <line num="217" type="stmt" count="1"/>
+        <line num="218" type="stmt" count="1"/>
+        <line num="219" type="stmt" count="1"/>
+        <line num="222" type="method" name="isOfBultinType" visibility="private" complexity="8" crap="31.32" count="2"/>
+        <line num="224" type="stmt" count="2"/>
+        <line num="225" type="stmt" count="0"/>
+        <line num="226" type="stmt" count="2"/>
+        <line num="227" type="stmt" count="0"/>
+        <line num="228" type="stmt" count="2"/>
+        <line num="229" type="stmt" count="0"/>
+        <line num="230" type="stmt" count="0"/>
+        <line num="231" type="stmt" count="2"/>
+        <line num="232" type="stmt" count="2"/>
+        <metrics loc="235" ncloc="214" classes="1" methods="6" coveredmethods="0" conditionals="99" coveredconditionals="57" statements="124" coveredstatements="60" elements="229" coveredelements="117"/>
+      </file>
+    </package>
+    <file name="/home/haeckel/code/personal/marshal/src/Arr/Unmarshallable.php">
+      <metrics loc="12" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <file name="/home/haeckel/code/personal/marshal/src/Json/BiMarshallableInterface.php">
+      <metrics loc="14" ncloc="14" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+    </file>
+    <package name="Haeckel\Marshall\Json">
+      <file name="/home/haeckel/code/personal/marshal/src/Json/BiMarshallableTrait.php">
+        <class name="Haeckel\Marshall\Json\BiMarshallableTrait" namespace="Haeckel\Marshall\Json">
+          <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+        </class>
+        <metrics loc="12" ncloc="12" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/Json/MarshallableTrait.php">
+        <class name="Haeckel\Marshall\Json\MarshallableTrait" namespace="Haeckel\Marshall\Json">
+          <metrics complexity="2" methods="2" coveredmethods="0" conditionals="2" coveredconditionals="0" statements="2" coveredstatements="0" elements="6" coveredelements="0"/>
+        </class>
+        <line num="14" type="method" name="jsonSerialize" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="16" type="stmt" count="0"/>
+        <line num="19" type="method" name="getFilter" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="21" type="stmt" count="0"/>
+        <metrics loc="24" ncloc="23" classes="1" methods="2" coveredmethods="0" conditionals="2" coveredconditionals="0" statements="2" coveredstatements="0" elements="6" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/Json/UnmarshallableTrait.php">
+        <class name="Haeckel\Marshall\Json\UnmarshallableTrait" namespace="Haeckel\Marshall\Json">
+          <metrics complexity="1" methods="1" coveredmethods="1" conditionals="1" coveredconditionals="1" statements="2" coveredstatements="2" elements="4" coveredelements="4"/>
+        </class>
+        <line num="17" type="method" name="unmarshallFromJson" visibility="public" complexity="1" crap="1" count="2"/>
+        <line num="19" type="stmt" count="2"/>
+        <line num="20" type="stmt" count="2"/>
+        <metrics loc="23" ncloc="19" classes="1" methods="1" coveredmethods="1" conditionals="1" coveredconditionals="1" statements="2" coveredstatements="2" elements="4" coveredelements="4"/>
+      </file>
+    </package>
+    <package name="Haeckel\Marshall">
+      <file name="/home/haeckel/code/personal/marshal/src/SerializedName.php">
+        <class name="Haeckel\Marshall\SerializedName" namespace="Haeckel\Marshall">
+          <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+        </class>
+        <line num="10" type="method" name="__construct" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="12" type="stmt" count="0"/>
+        <metrics loc="14" ncloc="14" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/UnmarshalEx.php">
+        <class name="Haeckel\Marshall\UnmarshalEx" namespace="Haeckel\Marshall">
+          <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+        </class>
+        <metrics loc="10" ncloc="10" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+      </file>
+      <file name="/home/haeckel/code/personal/marshal/src/UnmarshalFactoryMethod.php">
+        <class name="Haeckel\Marshall\UnmarshalFactoryMethod" namespace="Haeckel\Marshall">
+          <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+        </class>
+        <metrics loc="11" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
+      </file>
+    </package>
+    <metrics files="17" loc="485" ncloc="452" classes="8" methods="14" coveredmethods="2" conditionals="119" coveredconditionals="59" statements="146" coveredstatements="63" elements="279" coveredelements="124"/>
+  </project>
+</coverage>

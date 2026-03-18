@@ -1,0 +1,57 @@
+{
+    "name": "haeckel/marshall",
+    "description": "Marshaling and unmarshaling of php objects",
+    "type": "library",
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.3",
+        "squizlabs/php_codesniffer": "^4.0"
+    },
+    "license": "LGPL-3.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Haeckel\\Marshall\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Haeckel\\Marshall\\Test\\": "test/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dominik Häckel",
+            "email": "dh@dc.ag"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.2",
+        "haeckel/exception": "^1.2"
+    },
+    "scripts": {
+        "test": [
+            "@putenv XDEBUG_MODE=coverage",
+            "vendor/bin/phpunit"
+        ],
+         "testSilent": [
+            "@putenv XDEBUG_MODE=coverage",
+            "vendor/bin/phpunit --no-output 2> /dev/null"
+        ],
+        "phpstan": [
+            "vendor/bin/phpstan"
+        ],
+        "cs": [
+            "vendor/bin/phpcs src/"
+        ],
+        "cbf": [
+            "vendor/bin/phpcbf src/"
+        ],
+        "ci": [
+            "@cbf",
+            "@cs",
+            "@phpstan -q",
+            "@testSilent"
+        ]
+    }
+}
